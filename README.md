@@ -1,6 +1,6 @@
 # Abed Ellorm Agbesi
 
-**Executive Director, [ThirdTap Technologies Limited](https://github.com/AbedCreate/thirdtap-site)**
+**Executive Director, [ThirdTap Technologies Limited](https://abedcreate.github.io/)**
 
 I build software for African schools, businesses and road users, from the mobile app through to the cloud backend.
 
