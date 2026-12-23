@@ -10,6 +10,7 @@ I build software for African schools, businesses and road users, from the mobile
 | --- | --- | --- |
 | **[SMIK-Af](https://www.smikaf.com)** | School Management and Intelligence Kit – Africa. A connected platform for running a school, with web and mobile apps. | Live |
 | **[TripGuard](https://abedcreate.github.io/tripguard-site/)** | Mobility safety app. Check a vehicle or phone number for past safety reports before a trip, and report dangerous driving. | Live |
+| **[ThirdTap](https://abedcreate.github.io/thirdtap-site/)** | A marketplace connecting service providers, businesses and customers across Ghana. | Active |
 | **ThirdCount** | Stock control, reconciliation and internal audit for businesses. *Count. Reconcile. Control.* | In early use |
 | **ThirdOS** | Multi-tenant AI operating system for running organisations. *Minds. Energies. Purposes.* | In development |
 
